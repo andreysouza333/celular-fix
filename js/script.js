@@ -64,8 +64,8 @@ form.addEventListener("submit", function (evento) {
   }
 
   // mensagem: pelo menos 10 caracteres
-  if (campoMensagem.value.trim().length < 20) {
-    mostrarErro(campoMensagem, "erro-mensagem", "Escreva as falhas que aconteceram com seu dispositivo com pelo menos 20 caracteres.");
+  if (campoMensagem.value.trim().length < 10) {
+    mostrarErro(campoMensagem, "erro-mensagem", "Escreva as falhas que aconteceram com seu dispositivo com pelo menos 10 caracteres.");
     valido = false;
   } else {
     mostrarErro(campoMensagem, "erro-mensagem", "");
